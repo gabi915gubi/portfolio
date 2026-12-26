@@ -1,82 +1,101 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfólio - Hélio Gabriel</title>
-    
-    <link rel="stylesheet" href="./style/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0c0c0d">
+  <meta name="description" content="Portfólio de Hélio Castro, formado em Desenvolvimento de Sistemas pela Proz Educação. Conheça projetos, tecnologias e formas de contato.">
+  <meta property="og:title" content="Hélio Castro — Portfólio">
+  <meta property="og:description" content="Projetos, desenvolvimento de sistemas e tecnologia.">
+  <meta property="og:type" content="website">
+  <title>Hélio Castro — Início</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <link rel="stylesheet" href="./style/style.css">
+  <script src="./script/script.js" defer></script>
 </head>
 <body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <div class="site-shell">
+    <aside class="profile-card" aria-label="Perfil de Hélio Castro">
+      <a class="profile-photo-frame" href="index.html" aria-label="Ir para a página inicial">
+        <img src="./assets/helio-castro.webp" alt="Retrato de Hélio Castro em preto e branco" width="400" height="400">
+        <span class="photo-corner">HC</span>
+      </a>
+      <div class="profile-body">
+        <p class="profile-eyebrow">PORTFÓLIO PESSOAL</p>
+        <h2>Hélio Castro</h2>
+        <p class="profile-role">Desenvolvimento de Sistemas</p>
+        <div class="profile-dash"></div>
+        <p class="profile-blurb">Projetos, tecnologia e soluções construídas com curiosidade e prática.</p>
+        <div class="social-links" aria-label="Redes profissionais">
+          <a href="https://github.com/gabi915gubi" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><svg class="" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 6v-3.9a3.4 3.4 0 0 0-.9-2.7c3-.3 6.1-1.5 6.1-6.7a5.2 5.2 0 0 0-1.4-3.6 4.8 4.8 0 0 0-.1-3.6S17.5 1.2 14 3a13.2 13.2 0 0 0-7 0C3.5 1.2 2.3 1.5 2.3 1.5a4.8 4.8 0 0 0-.1 3.6A5.2 5.2 0 0 0 .8 8.7c0 5.2 3.1 6.4 6.1 6.7A3.4 3.4 0 0 0 6 18.1V22"/></svg></a>
+          <a href="https://linkedin.com/in/h%C3%A9liogabriel" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn"><svg class="" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.5 9v11M4.5 4.5v.1M9.5 20v-6.1c0-2.1 1.2-3.4 3.1-3.4s3 1.3 3 3.4V20M9.5 10.5V20M20 20v-6.1c0-3.7-2-5.6-4.8-5.6-2.2 0-3.5 1.2-4.1 2.3"/></svg></a>
+          <a href="mailto:gabrielhelio915@gmail.com" aria-label="E-mail" title="E-mail"><svg class="" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg></a>
+        </div>
+      </div>
+      <div class="profile-foot"><span class="foot-dot"></span><span>DIVINÓPOLIS, MG</span></div>
+    </aside>
 
-    <button id="modo">🌓 Modo Escuro</button>
+    <main class="main-column" id="conteudo">
+      <header class="topbar">
+        <a class="mini-brand" href="index.html" aria-label="Hélio Castro — início">HC<span>.</span></a>
+        <nav class="icon-nav" aria-label="Navegação principal"><a class="nav-icon is-active" href="index.html" aria-label="Início" title="Início" aria-current="page"><svg class="" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m3 10 9-7 9 7"/><path d="M5 9v11h14V9"/><path d="M9 20v-6h6v6"/></svg></a><a class="nav-icon" href="projects.html" aria-label="Projetos" title="Projetos"><svg class="" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 6.5A1.5 1.5 0 0 1 4.5 5H10l2 2h7.5A1.5 1.5 0 0 1 21 8.5v9a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5z"/></svg></a><a class="nav-icon" href="experience.html" aria-label="Formação e prática" title="Formação e prática"><svg class="" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18M10 12v2h4v-2"/></svg></a><a class="nav-icon" href="blog.html" aria-label="Aprendizados" title="Aprendizados"><svg class="" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21z"/><path d="M4 5.5v13A2.5 2.5 0 0 1 6.5 16H20M8 7h8M8 10h8"/></svg></a><a class="nav-icon" href="contact.html" aria-label="Contato" title="Contato"><svg class="" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg></a></nav>
+        <a class="topbar-contact" href="contact.html" aria-label="Entre em contato"><svg class="" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+      </header>
+      <div class="page-content">
 
-    <main>
-        <header>
-            <h1 id="meuNome">Carregando nome...</h1>
-            <p id="minhaBio" class="bio-texto">Carregando biografia...</p>
-        </header>
+<section class="home-page page-enter" aria-labelledby="page-title">
+  <div class="hero-block">
+    <p class="eyebrow"><span></span> DESENVOLVIMENTO DE SISTEMAS · PORTFÓLIO</p>
+    <h1 id="page-title" class="display-title"><span class="title-muted">DESENVOLVEDOR</span><br>DE SISTEMAS<span class="title-period">.</span></h1>
+    <p class="hero-summary">Sou Hélio Castro, formado em Desenvolvimento de Sistemas pela Proz Educação. Gosto de transformar ideias em aplicações funcionais, explorando desenvolvimento web, programação, bancos de dados e integração entre sistemas.</p>
+    <div class="hero-actions">
+      <a class="primary-link" href="projects.html">CONHECER PROJETOS <span>↗</span></a>
+      <a class="quiet-link" href="contact.html">ENTRAR EM CONTATO <span>↗</span></a>
+    </div>
+  </div>
 
-        <hr>
+  <div class="stat-strip" aria-label="Resumo profissional">
+    <div><strong>01</strong><span>FORMAÇÃO<br>CONCLUÍDA</span></div>
+    <div><strong>03</strong><span>PROJETOS<br>EM DESTAQUE</span></div>
+    <div><strong>WEB +<br>DESKTOP</strong><span>ÁREAS DE<br>PRÁTICA</span></div>
+  </div>
 
-        <section class="info-academica">
-            <p id="curso">📚 Carregando curso...</p>
-            <p id="instituicao">🏫 Carregando instituição...</p>
-            <p id="statusNota">📊 Carregando status...</p>
-        </section>
+  <div class="focus-cards">
+    <a class="focus-card focus-card-white" href="projects.html#tudoaqui">
+      <span class="focus-label">01 / PROJETO EM DESTAQUE</span>
+      <span class="focus-glyph">▤</span>
+      <strong>TudoAqui<br>Catálogo Digital</strong>
+      <span class="focus-arrow">↗</span>
+    </a>
+    <a class="focus-card focus-card-dark" href="experience.html">
+      <span class="focus-label">02 / FORMAÇÃO</span>
+      <span class="focus-glyph">◇</span>
+      <strong>Desenvolvimento<br>de Sistemas</strong>
+      <span class="focus-arrow">↗</span>
+    </a>
+  </div>
 
-        <hr>
-
-        <section class="tempo-section">
-            <p id="diaAtual">📅 </p>
-            <p id="tempoRestante">🎓 </p>
-        </section>
-
-        <hr>
-
-        <section>
-            <h3>⚡ Minhas Habilidades</h3>
-            <ul id="lista-habilidades"></ul>
-        </section>
-
-        <hr>
-
-        <section id="quiz-container">
-            <h3>🧠 Qual perfil de desenvolvedor você prefere?</h3>
-            <div class="quiz-botoes">
-                <button id="btn-visual">🎨 Front-End (Visual)</button>
-                <button id="btn-logica">⚙️ Back-End (Lógica)</button>
-            </div>
-            <p id="resultado-quiz">Selecione uma opção acima.</p>
-        </section>
-
-        <hr>
-
-        <section class="interactive-box">
-            <h3>👋 Vamos nos conhecer?</h3>
-            <input type="text" id="nomeInput" placeholder="Digite seu nome aqui">
-            <button id="btnNome">Enviar</button>
-            <p id="resultadoNome"></p>
-        </section>
-
-        <hr>
-
-        <section class="api-box">
-            <h3>💬 Frase do Dia (API Internacional)</h3>
-            <button id="buscar-frase">🔄 Buscar Frase</button>
-            <button id="traduzir-frase" disabled>🇧🇷 Traduzir Frase</button>
-            <p id="resultado-frase">Clique no botão para carregar uma frase aleatória.</p>
-        </section>
-
-        <hr>
-
-        <section>
-            <h3>📂 Meus Projetos Principais</h3>
-            <div id="lista-projects" style="display:none;"></div> 
-            <div id="lista-projetos" class="projetos-grid"></div>
-        </section>
+  <section class="home-lower" aria-labelledby="home-more-title">
+    <div>
+      <p class="eyebrow"><span></span> UM POUCO MAIS</p>
+      <h2 id="home-more-title" class="section-title"><span class="title-muted">TECNOLOGIA</span><br>NA PRÁTICA<span class="title-period">.</span></h2>
+    </div>
+    <p class="lower-copy">Do desenvolvimento de interfaces ao armazenamento de dados, meus projetos reúnem diferentes partes da construção de software. Explore os trabalhos, conheça minha formação e veja as tecnologias que venho aplicando.</p>
+  </section>
+  <div class="quick-links">
+    <a href="projects.html"><span>01</span><strong>Projetos recentes</strong><em>Conheça o que construí</em><b>↗</b></a>
+    <a href="experience.html"><span>02</span><strong>Formação e prática</strong><em>Minha trajetória na tecnologia</em><b>↗</b></a>
+    <a href="blog.html"><span>03</span><strong>Aprendizados</strong><em>Assuntos presentes nos projetos</em><b>↗</b></a>
+  </div>
+</section>
+      </div>
+      <footer class="site-footer">
+        <a class="footer-mark" href="index.html">HC<span>.</span></a>
+        <p>© <span data-current-year>2026</span> Hélio Castro · Portfólio pessoal</p>
+        <a class="footer-top" href="#conteudo">VOLTAR AO TOPO ↑</a>
+      </footer>
     </main>
-
-    <script src="./script/script.js"></script>
+  </div>
 </body>
 </html>
